@@ -14,23 +14,24 @@
 }
 
 .pokemonDetails {
-    font-size: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
     letter-spacing: 0.05em;
     background: #00000017;
-    padding: 1px 1px 1px 3px;
+    padding: 0 1px 0 3px;
     line-height: 1em;
-    height: 13px;
     margin-top: 11px;
+    border-bottom-right-radius: 5px;
+    border-bottom-left-radius: 5px;
 }
 
 .pokemonNumber {
-    float: left;
     text-align: left;
     border-bottom-left-radius: 5px;
 }
 
 .pokemonRegion {
-    float: right;
     text-align: right;
     border-bottom-right-radius: 5px;
     overflow: hidden;

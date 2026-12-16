@@ -10,8 +10,8 @@ const DivStat = styled.div`
 	color: white;
 
 	span {
-		font-family: var(--sf-font);
-		font-weight: var(--sf-w-medium);
+		font-family: var(--nmc-font);
+		font-weight: var(--nmc-w-medium);
 		letter-spacing: 0.08em;
 		text-transform: uppercase;
 	}

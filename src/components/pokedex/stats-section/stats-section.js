@@ -9,22 +9,16 @@ const DivStat = styled.div`
 	padding: 7px;
 	color: white;
 
-	span {
-		font-family: var(--nmc-font);
-		font-weight: var(--nmc-w-medium);
-		letter-spacing: 0.08em;
-		text-transform: uppercase;
-	}
 `;
 
 let StatsSection = ({stats}) => {
 	return (
 		<DivStat>
 			<h2>Stats</h2>
-			<span>Caught: {stats.caught}/{stats.total - stats.unavailable}</span><br/>
-			<span>Unavailable: {stats.unavailable}</span><br/>
-			<span>Remaining: {stats.total - stats.unavailable - stats.caught}</span><br/>
-			<span>Total: {stats.total}</span><br/>
+			<span><strong className="nmc-label">Caught:</strong> {stats.caught}/{stats.total - stats.unavailable}</span><br/>
+			<span><strong className="nmc-label">Unavailable:</strong> {stats.unavailable}</span><br/>
+			<span><strong className="nmc-label">Remaining:</strong> {stats.total - stats.unavailable - stats.caught}</span><br/>
+			<span><strong className="nmc-label">Total:</strong> {stats.total}</span><br/>
 		</DivStat>
 	);
 }

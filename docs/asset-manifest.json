@@ -1,19 +1,19 @@
 {
   "files": {
-    "main.css": "./static/css/main.06b19853.css",
-    "main.js": "./static/js/main.ee9f7f46.js",
-    "static/css/86.200c4a7d.chunk.css": "./static/css/86.200c4a7d.chunk.css",
+    "main.css": "./static/css/main.ad410c0e.css",
+    "main.js": "./static/js/main.b03fba51.js",
+    "static/css/86.381cb352.chunk.css": "./static/css/86.381cb352.chunk.css",
     "static/js/86.02d63179.chunk.js": "./static/js/86.02d63179.chunk.js",
     "static/media/pokedex-background.png": "./static/media/pokedex-background.ebeadb613363f9ee4f3d.png",
     "service-worker.js": "./service-worker.js",
     "index.html": "./index.html",
-    "main.06b19853.css.map": "./static/css/main.06b19853.css.map",
-    "main.ee9f7f46.js.map": "./static/js/main.ee9f7f46.js.map",
-    "86.200c4a7d.chunk.css.map": "./static/css/86.200c4a7d.chunk.css.map",
+    "main.ad410c0e.css.map": "./static/css/main.ad410c0e.css.map",
+    "main.b03fba51.js.map": "./static/js/main.b03fba51.js.map",
+    "86.381cb352.chunk.css.map": "./static/css/86.381cb352.chunk.css.map",
     "86.02d63179.chunk.js.map": "./static/js/86.02d63179.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.06b19853.css",
-    "static/js/main.ee9f7f46.js"
+    "static/css/main.ad410c0e.css",
+    "static/js/main.b03fba51.js"
   ]
 }

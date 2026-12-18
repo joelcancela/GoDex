@@ -12,10 +12,8 @@ import {
 import styled from 'styled-components';
 
 const DivStat = styled.div`
-	background-color: rgba(0, 0, 0, 0.5);
 	border-radius: 10px;
 	padding: 7px;
-	color: white;
 `;
 
 const Label = styled.label`
@@ -82,7 +80,7 @@ let FilterSection = ({hideUnavailableProp,
 		}
 	});
 
-	return (<DivStat>
+	return (<DivStat className="nmc-panel">
 		<h2>Filters</h2>
 		<div>
 			<Label htmlFor="obtained">
